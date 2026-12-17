@@ -21,3 +21,9 @@ services:
     tags:
       - name: event.listener
         identifier: tag-after-tca-compilation
+
+  WapplerSystems\Tag\Command\MergeDuplicateTagsCommand:
+    tags:
+      - name: console.command
+        command: 'tag:merge-duplicates'
+        description: 'Merge duplicate sys_tag records into a single canonical tag'
